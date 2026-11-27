@@ -1,0 +1,14 @@
+{
+  "name": "@openmuse/dsh-conversation-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {"node": ">=22.22.2"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "upstream:check": "node scripts/upstream.mjs check",
+    "upstream:sync": "node scripts/upstream.mjs sync"
+  }
+}

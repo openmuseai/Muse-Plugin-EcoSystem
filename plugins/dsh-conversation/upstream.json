@@ -1,0 +1,15 @@
+{
+  "schema": "openmuse.upstream/1",
+  "repository": "https://github.com/dataelement/dsh-desktop",
+  "commit": "0f3ac98769e428b1b377ad712d96180c58b86395",
+  "dshVersion": "0.2.2-rc.5",
+  "files": {
+    "src/main/mobile/lan-mobile-pages.ts": "457e9fd0c2c5568f4128bb0b1a28cae76fe6dfb940a3ec350bb3c12b5a473b50",
+    "LICENSE": "434c81c99d0154715e5bdfca16fe5fcc4473346d34a329e19d2aea4ef73cb29e"
+  },
+  "localChanges": [
+    "Extract renderer only; no pairing, network, model credentials or composer.",
+    "Normalize native journal envelopes; render transient state with durable settlement.",
+    "CSP, native lifecycle bridge and unsupported-content fallback are owned by this plugin."
+  ]
+}
