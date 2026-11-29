@@ -80,7 +80,7 @@
       "path": "plugins/markdown",
       "repository": "openmuseai/muse-plugin-markdown",
       "url": "https://github.com/openmuseai/muse-plugin-markdown.git",
-      "commit": "bf3f88be9198f2f096afdf2ecb6ee166f7316f13",
+      "commit": "d9b82009c743439d13033c1ec6f4e5709db038fe",
       "migrationTag": "migration/2026-11-25",
       "migrationMerge": "1ea3d17942bbaa7e64a8a4f0c62e900e19e07089",
       "sourceCandidate": true
